@@ -19,11 +19,8 @@ class Predictor(object):
             model_storage_engine (triage.storage.ModelStorageEngine)
             db_engine (sqlalchemy.engine)
         """
-        self.project_path = project_path
-        self.model_storage_engine = model_storage_engine
-        self.db_engine = db_engine
-        if self.db_engine:
-            self.sessionmaker = sessionmaker(bind=self.db_engine)
+        """TODO: Implement this function"""
+        pass
 
     def load_model(self, model_id):
         """Downloads the cached model associated with a given model id

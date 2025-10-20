@@ -35,19 +35,22 @@ class S3Store(Store):
 
 
 class FSStore(Store):
+
     def exists(self):
-        return os.path.isfile(self.path)
+        """TODO: Implement this function"""
+        pass
 
     def write(self, obj):
-        with open(self.path, 'w+b') as f:
-            pickle.dump(obj, f)
+        """TODO: Implement this function"""
+        pass
 
     def load(self):
-        with open(self.path, 'rb') as f:
-            return pickle.load(f)
+        """TODO: Implement this function"""
+        pass
 
     def delete(self):
-        os.remove(self.path)
+        """TODO: Implement this function"""
+        pass
 
 
 class MemoryStore(Store):

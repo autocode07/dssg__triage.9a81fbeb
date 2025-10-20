@@ -26,19 +26,6 @@ class FeatureGroupCreator(object):
         'all': all_subsetter,
     }
 
-    def __init__(self, definition):
-        """
-        Args:
-            definition (dict) rules for generating feature groups
-                Each key must correspond to a key in self.subsetters
-                Each value (a list) must be understood by the subsetter
-        """
-        self.definition = definition
-
-        for subsetter in self.definition.keys():
-            if subsetter not in self.subsetters:
-                raise KeyError('Unknown subsetter %s received', subsetter)
-
     def subsets(self, feature_dictionary):
         """Generate subsets of a feature dict
 
